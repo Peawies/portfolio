@@ -40,9 +40,13 @@ var WORKS = [
   { title: 'Spirit',   category: 'Mobs',  image: 'images/spirits/spirit.gif',   tools: 'Blockbench, Aseprite', description: 'A "water spirit" NPC model, with <em>curious</em> animation, for one of the projects of <em>Letcraft Educación</em>.' },
   { title: 'Spirit',   category: 'Mobs',  image: 'images/spirits/spiritfem.gif',   tools: 'Blockbench, Aseprite', description: 'A "water spirit" NPC model, with <em>surprised</em> animation, for one of the projects of <em>Letcraft Educación</em>.' },
    
+  { title: 'Santa Zombie',   category: ['Mobs'],  image: 'images/christmas/santa.gif',   tools: 'Blockbench, Aseprite', description: 'Santa Zombie Pet Skin for <em>CraftersMC</em>\'s Christmas Bundle, including animations.' },
+  { title: 'Gingerbread Ghoul',   category: ['Mobs'],  image: 'images/christmas/gingerbread.gif',   tools: 'Blockbench, Aseprite', description: 'Gingerbread Ghoul Pet Skin for <em>CraftersMC</em>\'s Christmas 2026 celebration, including animations.' },
+  { title: 'Watermelon Cat',   category: ['Mobs'],  image: 'images/christmas/watermelon.png',   tools: 'Blockbench, Aseprite', description: 'Watermelon Ocelot Pet Skin for <em>CraftersMC</em>\'s April Fools update, including animations.' },
   { title: 'Teddy Bear',   category: ['Props'],  image: 'images/valentine/teddy.png',   tools: 'Blockbench, Aseprite', description: 'Teddy bear furnitures for <em>CraftersMC</em>\'s Valentine\'s Day Bundle.' },
   { title: 'Heart Balloon',   category: ['Props'],  image: 'images/valentine/heart.png',   tools: 'Blockbench, Aseprite', description: 'Heart balloon furnitures for <em>CraftersMC</em>\'s Valentine\'s Day Bundle.' },
   { title: 'Cherry Blossom Panda',   category: ['Mobs'],  image: 'images/valentine/panda.gif',   tools: 'Blockbench, Aseprite', description: 'Cherry Blossom Panda Pet Skin for <em>CraftersMC</em>\'s Valentine\'s Day Bundle, including animations.' },
+  { title: 'Easter Rabbit',   category: ['Mobs'],  image: 'images/easter/easter_rabbit.gif',   tools: 'Blockbench, Aseprite', description: 'Easter Rabbit Pet Skin for <em>CraftersMC</em>\'s Easter Bundle, including animations.' },
   { title: 'Easter Egg Nest',   category: ['Props'],  image: 'images/easter/nest.png',   tools: 'Blockbench, Aseprite', description: 'Easter egg nest furniture for <em>CraftersMC</em>\'s Easter Bundle.' },
   { title: 'Easter Egg',   category: ['Props'],  image: 'images/easter/egg.gif',   tools: 'Blockbench, Aseprite', description: 'Easter egg furnitures for <em>CraftersMC</em>\'s Easter Bundle.' },
   
